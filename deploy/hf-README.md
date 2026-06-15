@@ -7,7 +7,7 @@ sdk: docker
 app_port: 7860
 pinned: false
 license: mit
-short_description: A self-improving immune system for financial crime (co-evolutionary AML sandbox).
+short_description: Co-evolutionary AML sandbox — adversary vs graph detector
 ---
 
 # RED QUEEN
