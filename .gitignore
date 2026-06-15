@@ -1,0 +1,24 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pt
+.env
+
+# data & artifacts (large / regenerated)
+data/raw/
+data/snapshots/
+artifacts/runs/
+artifacts/models/
+artifacts/vectors/
+artifacts/*.log
+!artifacts/.gitkeep
+
+# node / next
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+
+# os
+.DS_Store

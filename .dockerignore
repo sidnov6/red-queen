@@ -1,0 +1,18 @@
+# keep the build context small & the image lean
+.venv/
+**/__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.git/
+artifacts/*.log
+
+# large / regenerated — re-downloaded or retrained at runtime
+data/raw/
+data/snapshots/
+artifacts/models/
+artifacts/vectors/
+artifacts/runs/**/*.pt        # heavy detector checkpoints (state.json + codex.jsonl still ship)
+
+.DS_Store

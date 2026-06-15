@@ -1,0 +1,40 @@
+# --- core numerics ---
+numpy>=1.26,<2.1
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+networkx>=3.3
+
+# --- graph deep learning ---
+torch>=2.4
+torch_geometric>=2.6
+
+# --- anomaly / classic ML fallbacks ---
+pyod>=2.0
+
+# --- adversary / referee contract ---
+pydantic>=2.8
+jsonschema>=4.23
+
+# --- RAG / vector store + embeddings ---
+chromadb>=0.5.5
+sentence-transformers>=3.0
+
+# --- api server ---
+fastapi>=0.115
+uvicorn[standard]>=0.30
+websockets>=13.0
+httpx>=0.27
+
+# --- experiment tracking ---
+mlflow>=2.16
+
+# --- optional real LLM (adversary/referee swap-in) ---
+anthropic>=0.39
+
+# --- utils ---
+rich>=13.8
+typer>=0.12
+python-dotenv>=1.0
+orjson>=3.10
+pytest>=8.0
